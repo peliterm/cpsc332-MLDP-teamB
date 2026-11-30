@@ -20,6 +20,8 @@ The Java evaluator would still use static types internally to handle our validat
 We would use automatic memory management through Java instead of requiring users to allocate or free memory themselves.
 In our Module 3 mileage program, the mileage variable changes each time the user enters a new reading.
 
+<img width="702" height="476" alt="image" src="https://github.com/user-attachments/assets/47bece5b-04e1-419f-9c5b-a9ade6d0820e" />
+
 The runtime would manage these values along with any temporary error messages created during validation.
 Once the program finishes, local variables would go out of scope and Java could clean up objects that are no longer needed.
 This would allow us to keep memory management simple without needing to add additional commands to our language.
